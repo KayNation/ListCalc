@@ -68,3 +68,13 @@ Keep the local web server running in a separate terminal while running the brows
 ## Status
 
 The web app passed 14 core tests and its browser smoke test on 27 September 2026. The browser test covered phone and desktop layouts, payment flows, migration, and offline assets.
+
+## Contributing
+
+Try the [live app](https://kaynation.github.io/ListCalc/) and report bugs or suggest improvements in [GitHub Issues](https://github.com/KayNation/ListCalc/issues). For a bug, include the app version if visible, your browser, the steps to reproduce it, and what you expected to happen. Use sample amounts and omit personal payment records.
+
+For code changes, run `npm test` before opening a pull request. Run the browser smoke test above if your changes affect the interface, saved data, or offline behavior.
+
+## License
+
+The ListCalc web app is available under the [MIT License](LICENSE).
